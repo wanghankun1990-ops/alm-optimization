@@ -1,0 +1,530 @@
+{
+  "horizon_months": 12,
+  "valuation_basis": "discounted_value",
+  "roe_add_dividends": false,
+  "growth_convention": "annual_decimal_divided_by_12",
+  "operating_cost": {
+    "monthly_total": 10733000000.0
+  },
+  "accounts": [
+    {
+      "account_code": "S010101010000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010101020000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010101030000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010101040000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010101050000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102010101",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102010102",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102010103",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102010201",
+      "paper_role": "bond"
+    },
+    {
+      "account_code": "S010102010202",
+      "paper_role": "bond"
+    },
+    {
+      "account_code": "S010102010203",
+      "paper_role": "bond"
+    },
+    {
+      "account_code": "S010102020000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102030000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010102040000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010103010000",
+      "paper_role": "other_asset",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010103020200",
+      "paper_role": "other_asset",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010201000000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010202010000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010202020000",
+      "paper_role": "enterprise",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S010203000000",
+      "paper_role": "other_asset",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020101010100",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020101010200",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020101020100",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020101020200",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020102010100",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102010200",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102010300",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102010400",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102010500",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102020100",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102020200",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102020300",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020102020400",
+      "paper_role": "financing"
+    },
+    {
+      "account_code": "S020201000000",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    },
+    {
+      "account_code": "S020202000000",
+      "paper_role": "term",
+      "business_growth_rate_annual": 0.03
+    }
+  ],
+  "interest_mode": "t0_embedded_new_contracts",
+  "decision_bucket_layout": {
+    "labels": [
+      "1M",
+      "2M",
+      "3M",
+      "4M",
+      "5M",
+      "6M",
+      "7M",
+      "8M",
+      "9M",
+      "10M",
+      "11M",
+      "12M",
+      "13M",
+      "14M",
+      "15M",
+      "16M",
+      "17M",
+      "18M",
+      "19M",
+      "20M",
+      "21M",
+      "22M",
+      "23M",
+      "24M",
+      "25M",
+      "26M",
+      "27M",
+      "28M",
+      "29M",
+      "30M",
+      "31M",
+      "32M",
+      "33M",
+      "34M",
+      "35M",
+      "36M",
+      "37M",
+      "38M",
+      "39M",
+      "40M",
+      "41M",
+      "42M",
+      "43M",
+      "44M",
+      "45M",
+      "46M",
+      "47M",
+      "48M",
+      "49M",
+      "50M",
+      "51M",
+      "52M",
+      "53M",
+      "54M",
+      "55M",
+      "56M",
+      "57M",
+      "58M",
+      "59M",
+      "60M",
+      "10Y",
+      "15Y",
+      "20Y",
+      "25Y",
+      "30Y"
+    ],
+    "month_ranges": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        20,
+        20
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        22,
+        22
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        27,
+        27
+      ],
+      [
+        28,
+        28
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        33,
+        33
+      ],
+      [
+        34,
+        34
+      ],
+      [
+        35,
+        35
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        37,
+        37
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        39,
+        39
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        43,
+        43
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        45,
+        45
+      ],
+      [
+        46,
+        46
+      ],
+      [
+        47,
+        47
+      ],
+      [
+        48,
+        48
+      ],
+      [
+        49,
+        49
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        51,
+        51
+      ],
+      [
+        52,
+        52
+      ],
+      [
+        53,
+        53
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        55,
+        55
+      ],
+      [
+        56,
+        56
+      ],
+      [
+        57,
+        57
+      ],
+      [
+        58,
+        58
+      ],
+      [
+        59,
+        59
+      ],
+      [
+        60,
+        60
+      ],
+      [
+        61,
+        120
+      ],
+      [
+        121,
+        180
+      ],
+      [
+        181,
+        240
+      ],
+      [
+        241,
+        300
+      ],
+      [
+        301,
+        360
+      ]
+    ],
+    "long_bucket_allocation": "uniform_monthly_contract_principal"
+  },
+  "new_business_interest_rule": "market_plus_spread_simple_interest_at_maturity",
+  "dividends": {
+    "enabled": true,
+    "payout_ratio": 0.307,
+    "profit_threshold": 0.0,
+    "cap_to_available_cash": true,
+    "minimum_cash_retained": 0.0,
+    "require_positive_equity": false
+  },
+  "amount_unit": "CNY",
+  "cash_topup_enabled": false,
+  "minimum_cash_cny": 1000000000.0,
+  "reserve_rule": {
+    "reserve_account_code": "S010102040000",
+    "deposit_account_codes": [
+      "S020101010100",
+      "S020101010200",
+      "S020101020100",
+      "S020101020200"
+    ],
+    "principal_ratio": 0.06,
+    "annual_interest_rate": 0.016463
+  }
+}

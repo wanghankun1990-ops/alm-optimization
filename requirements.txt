@@ -1,0 +1,10 @@
+# 基础数据科学包（确保基础镜像里有）
+numpy>=1.21
+scipy>=1.7
+torch>=1.8
+
+# FastAPI服务
+fastapi>=0.68
+uvicorn>=0.15
+openpyxl>=3.0
+pydantic>=2.0

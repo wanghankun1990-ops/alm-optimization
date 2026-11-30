@@ -1,0 +1,1878 @@
+{
+  "source": "src/scoring/scoring_engine.py DEFAULT_SEGMENTS/DEFAULT_RULES",
+  "score_scale": 500,
+  "segments": {
+    "LCR": [
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 1.2,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 1.2,
+        "max_value": 1.226,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 1.226,
+        "max_value": 1.252,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 1.252,
+        "max_value": 1.278,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 1.278,
+        "max_value": 1.304,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 1.304,
+        "max_value": 1.33,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 1.33,
+        "max_value": 1.342,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 1.342,
+        "max_value": 1.354,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 1.354,
+        "max_value": 1.366,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 1.366,
+        "max_value": 1.378,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 1.378,
+        "max_value": 1.39,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 1.39,
+        "max_value": 1.404,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 1.404,
+        "max_value": 1.418,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 1.418,
+        "max_value": 1.432,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 1.432,
+        "max_value": 1.446,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 1.446,
+        "max_value": 1.46,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 1.46,
+        "max_value": 1.46,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 1.46,
+        "max_value": 1.48,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 1.48,
+        "max_value": 1.5,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 1.5,
+        "max_value": 1.52,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 1.52,
+        "max_value": 1.54,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 1.54,
+        "max_value": 1.56,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 1.56,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      }
+    ],
+    "NSFR": [
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 1,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 1,
+        "max_value": 1.003,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 1.003,
+        "max_value": 1.006,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 1.006,
+        "max_value": 1.009,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 1.009,
+        "max_value": 1.012,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 1.012,
+        "max_value": 1.015,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 1.015,
+        "max_value": 1.0176,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 1.0176,
+        "max_value": 1.0202,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 1.0202,
+        "max_value": 1.0228,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 1.0228,
+        "max_value": 1.0254,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 1.0254,
+        "max_value": 1.028,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 1.028,
+        "max_value": 1.0328,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 1.0328,
+        "max_value": 1.0376,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 1.0376,
+        "max_value": 1.0424,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 1.0424,
+        "max_value": 1.0472,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 1.0472,
+        "max_value": 1.052,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 1.052,
+        "max_value": 1.052,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 1.052,
+        "max_value": 1.062,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 1.062,
+        "max_value": 1.072,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 1.072,
+        "max_value": 1.082,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 1.082,
+        "max_value": 1.092,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 1.092,
+        "max_value": 1.102,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 1.102,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      }
+    ],
+    "EVE": [
+      {
+        "order": 1,
+        "min_value": 1.7,
+        "max_value": 9.99,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 1.64,
+        "max_value": 1.7,
+        "min_score": 30,
+        "max_score": 0,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 1.58,
+        "max_value": 1.64,
+        "min_score": 60,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 1.52,
+        "max_value": 1.58,
+        "min_score": 90,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 1.46,
+        "max_value": 1.52,
+        "min_score": 120,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 1.4,
+        "max_value": 1.46,
+        "min_score": 150,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 1.28,
+        "max_value": 1.4,
+        "min_score": 180,
+        "max_score": 150,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 1.16,
+        "max_value": 1.28,
+        "min_score": 210,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 1.04,
+        "max_value": 1.16,
+        "min_score": 240,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.92,
+        "max_value": 1.04,
+        "min_score": 270,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.8,
+        "max_value": 0.92,
+        "min_score": 300,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.76,
+        "max_value": 0.8,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.72,
+        "max_value": 0.76,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.68,
+        "max_value": 0.72,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.64,
+        "max_value": 0.68,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.6,
+        "max_value": 0.64,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.6,
+        "max_value": 0.6,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.52,
+        "max_value": 0.6,
+        "min_score": 490,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.44,
+        "max_value": 0.52,
+        "min_score": 480,
+        "max_score": 490,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.36,
+        "max_value": 0.44,
+        "min_score": 470,
+        "max_score": 480,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.28,
+        "max_value": 0.36,
+        "min_score": 460,
+        "max_score": 470,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.2,
+        "max_value": 0.28,
+        "min_score": 450,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0,
+        "max_value": 0.2,
+        "min_score": 450,
+        "max_score": 450,
+        "label": "🟢 安全"
+      }
+    ],
+    "ROE": [
+      {
+        "order": 1,
+        "min_value": 0.0,
+        "max_value": 0.06,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "硬约束红线 <6%"
+      },
+      {
+        "order": 2,
+        "min_value": 0.06,
+        "max_value": 0.08,
+        "min_score": 0,
+        "max_score": 135,
+        "label": "低于行业"
+      },
+      {
+        "order": 3,
+        "min_value": 0.08,
+        "max_value": 0.09,
+        "min_score": 135,
+        "max_score": 285,
+        "label": "行业中位"
+      },
+      {
+        "order": 4,
+        "min_value": 0.095,
+        "max_value": 0.0961,
+        "min_score": 285,
+        "max_score": 320,
+        "label": "⭐中信实测 9.61%"
+      },
+      {
+        "order": 5,
+        "min_value": 0.09,
+        "max_value": 0.1,
+        "min_score": 285,
+        "max_score": 360,
+        "label": "行业中上"
+      },
+      {
+        "order": 6,
+        "min_value": 0.1,
+        "max_value": 0.12,
+        "min_score": 360,
+        "max_score": 500,
+        "label": "优秀"
+      },
+      {
+        "order": 7,
+        "min_value": 0.12,
+        "max_value": 1.0,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "⭐满分"
+      }
+    ],
+    "IBL": [
+      {
+        "order": 1,
+        "min_value": 0.333,
+        "max_value": 9.99,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "红线 >33%"
+      },
+      {
+        "order": 2,
+        "min_value": 0.32,
+        "max_value": 0.333,
+        "min_score": 15,
+        "max_score": 0,
+        "label": "危险-重惩罚"
+      },
+      {
+        "order": 3,
+        "min_value": 0.315,
+        "max_value": 0.333,
+        "min_score": 75,
+        "max_score": 0,
+        "label": "⭐中信实测 31.51%"
+      },
+      {
+        "order": 4,
+        "min_value": 0.25,
+        "max_value": 0.3,
+        "min_score": 285,
+        "max_score": 135,
+        "label": "预警-轻惩罚"
+      },
+      {
+        "order": 5,
+        "min_value": 0.2,
+        "max_value": 0.25,
+        "min_score": 500,
+        "max_score": 285,
+        "label": "安全"
+      },
+      {
+        "order": 6,
+        "min_value": 0.2,
+        "max_value": 0.2,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "⭐适度最优"
+      },
+      {
+        "order": 7,
+        "min_value": 0.0,
+        "max_value": 0.2,
+        "min_score": 380,
+        "max_score": 500,
+        "label": "极低"
+      }
+    ],
+    "LR": [
+      {
+        "order": 1,
+        "min_value": 0.0,
+        "max_value": 0.04,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "硬约束红线 <4%"
+      },
+      {
+        "order": 2,
+        "min_value": 0.04,
+        "max_value": 0.045,
+        "min_score": 0,
+        "max_score": 135,
+        "label": "低于行业"
+      },
+      {
+        "order": 3,
+        "min_value": 0.045,
+        "max_value": 0.06,
+        "min_score": 135,
+        "max_score": 285,
+        "label": "行业中位"
+      },
+      {
+        "order": 4,
+        "min_value": 0.0673,
+        "max_value": 0.08,
+        "min_score": 320,
+        "max_score": 480,
+        "label": "⭐中信实测 6.73%"
+      },
+      {
+        "order": 5,
+        "min_value": 0.06,
+        "max_value": 0.08,
+        "min_score": 285,
+        "max_score": 500,
+        "label": "行业中上"
+      },
+      {
+        "order": 6,
+        "min_value": 0.08,
+        "max_value": 0.12,
+        "min_score": 500,
+        "max_score": 320,
+        "label": "优秀"
+      },
+      {
+        "order": 7,
+        "min_value": 0.12,
+        "max_value": 9.99,
+        "min_score": 320,
+        "max_score": 300,
+        "label": "⭐满分"
+      }
+    ],
+    "CAR": [
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 0.11,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.11,
+        "max_value": 0.1116,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.1116,
+        "max_value": 0.1132,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.1132,
+        "max_value": 0.1148,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.1148,
+        "max_value": 0.1164,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.1164,
+        "max_value": 0.118,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.118,
+        "max_value": 0.1188,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.1188,
+        "max_value": 0.1196,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.1196,
+        "max_value": 0.1204,
+        "min_score": 210,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.1204,
+        "max_value": 0.1212,
+        "min_score": 300,
+        "max_score": 400,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.1212,
+        "max_value": 0.122,
+        "min_score": 400,
+        "max_score": 420,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.122,
+        "max_value": 0.1236,
+        "min_score": 420,
+        "max_score": 440,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.1236,
+        "max_value": 0.1252,
+        "min_score": 440,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.1252,
+        "max_value": 0.1268,
+        "min_score": 460,
+        "max_score": 470,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.1268,
+        "max_value": 0.1284,
+        "min_score": 470,
+        "max_score": 480,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.1284,
+        "max_value": 0.13,
+        "min_score": 490,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.13,
+        "max_value": 0.13,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.13,
+        "max_value": 0.136,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.136,
+        "max_value": 0.142,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.142,
+        "max_value": 0.148,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.148,
+        "max_value": 0.154,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.154,
+        "max_value": 0.16,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0.16,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      }
+    ],
+    "CET1": [
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 0.087,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.087,
+        "max_value": 0.0876,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.0876,
+        "max_value": 0.0882,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.0882,
+        "max_value": 0.0888,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.0888,
+        "max_value": 0.0894,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.0894,
+        "max_value": 0.09,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.09,
+        "max_value": 0.0904,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.0904,
+        "max_value": 0.0908,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.0908,
+        "max_value": 0.0912,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.0912,
+        "max_value": 0.0916,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.0916,
+        "max_value": 0.092,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.092,
+        "max_value": 0.0936,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.0936,
+        "max_value": 0.0952,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.0952,
+        "max_value": 0.0968,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.0968,
+        "max_value": 0.0984,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.0984,
+        "max_value": 0.1,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.1,
+        "max_value": 0.1,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.1,
+        "max_value": 0.104,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.104,
+        "max_value": 0.108,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.108,
+        "max_value": 0.112,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.112,
+        "max_value": 0.116,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.116,
+        "max_value": 0.12,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0.12,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 0.11,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.11,
+        "max_value": 0.1116,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.1116,
+        "max_value": 0.1132,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.1132,
+        "max_value": 0.1148,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.1148,
+        "max_value": 0.1164,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.1164,
+        "max_value": 0.118,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.118,
+        "max_value": 0.1188,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.1188,
+        "max_value": 0.1196,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.1196,
+        "max_value": 0.1204,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.1204,
+        "max_value": 0.1212,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.1212,
+        "max_value": 0.122,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.122,
+        "max_value": 0.1236,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.1236,
+        "max_value": 0.1252,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.1252,
+        "max_value": 0.1268,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.1268,
+        "max_value": 0.1284,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.1284,
+        "max_value": 0.13,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.13,
+        "max_value": 0.13,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.13,
+        "max_value": 0.136,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.136,
+        "max_value": 0.142,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.142,
+        "max_value": 0.148,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.148,
+        "max_value": 0.154,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.154,
+        "max_value": 0.16,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0.16,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 0.06,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.06,
+        "max_value": 0.063,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.063,
+        "max_value": 0.066,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.066,
+        "max_value": 0.069,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.069,
+        "max_value": 0.072,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.072,
+        "max_value": 0.075,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.075,
+        "max_value": 0.077,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.077,
+        "max_value": 0.079,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.079,
+        "max_value": 0.081,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.081,
+        "max_value": 0.083,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.083,
+        "max_value": 0.085,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.085,
+        "max_value": 0.092,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.092,
+        "max_value": 0.099,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.099,
+        "max_value": 0.106,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.106,
+        "max_value": 0.113,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.113,
+        "max_value": 0.12,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.12,
+        "max_value": 0.12,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.12,
+        "max_value": 0.126,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.126,
+        "max_value": 0.132,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.132,
+        "max_value": 0.138,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.138,
+        "max_value": 0.144,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.144,
+        "max_value": 0.15,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0.15,
+        "max_value": 9.99,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 1,
+        "min_value": 0.3333,
+        "max_value": 9.99,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.32664,
+        "max_value": 0.3333,
+        "min_score": 30,
+        "max_score": 0,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.31998,
+        "max_value": 0.32664,
+        "min_score": 60,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.31332,
+        "max_value": 0.31998,
+        "min_score": 90,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.30666,
+        "max_value": 0.31332,
+        "min_score": 120,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.3,
+        "max_value": 0.30666,
+        "min_score": 150,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.29,
+        "max_value": 0.3,
+        "min_score": 180,
+        "max_score": 150,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.28,
+        "max_value": 0.29,
+        "min_score": 210,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.27,
+        "max_value": 0.28,
+        "min_score": 240,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.26,
+        "max_value": 0.27,
+        "min_score": 270,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.25,
+        "max_value": 0.26,
+        "min_score": 300,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.24,
+        "max_value": 0.25,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.23,
+        "max_value": 0.24,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.22,
+        "max_value": 0.23,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.21,
+        "max_value": 0.22,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.2,
+        "max_value": 0.21,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.2,
+        "max_value": 0.2,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.194,
+        "max_value": 0.2,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.188,
+        "max_value": 0.194,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.182,
+        "max_value": 0.188,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.176,
+        "max_value": 0.182,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.17,
+        "max_value": 0.176,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0,
+        "max_value": 0.17,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 1,
+        "min_value": 0,
+        "max_value": 0.0425,
+        "min_score": 0,
+        "max_score": 0,
+        "label": "🔴 不达标"
+      },
+      {
+        "order": 2,
+        "min_value": 0.0425,
+        "max_value": 0.0452,
+        "min_score": 0,
+        "max_score": 30,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 3,
+        "min_value": 0.0452,
+        "max_value": 0.0479,
+        "min_score": 30,
+        "max_score": 60,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 4,
+        "min_value": 0.0479,
+        "max_value": 0.0506,
+        "min_score": 60,
+        "max_score": 90,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 5,
+        "min_value": 0.0506,
+        "max_value": 0.0533,
+        "min_score": 90,
+        "max_score": 120,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 6,
+        "min_value": 0.0533,
+        "max_value": 0.056,
+        "min_score": 120,
+        "max_score": 150,
+        "label": "🟠 危险"
+      },
+      {
+        "order": 7,
+        "min_value": 0.056,
+        "max_value": 0.0574,
+        "min_score": 150,
+        "max_score": 180,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 8,
+        "min_value": 0.0574,
+        "max_value": 0.0588,
+        "min_score": 180,
+        "max_score": 210,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 9,
+        "min_value": 0.0588,
+        "max_value": 0.0602,
+        "min_score": 210,
+        "max_score": 240,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 10,
+        "min_value": 0.0602,
+        "max_value": 0.0616,
+        "min_score": 240,
+        "max_score": 270,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 11,
+        "min_value": 0.0616,
+        "max_value": 0.063,
+        "min_score": 270,
+        "max_score": 300,
+        "label": "🟡 预警"
+      },
+      {
+        "order": 12,
+        "min_value": 0.063,
+        "max_value": 0.0664,
+        "min_score": 300,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 13,
+        "min_value": 0.0664,
+        "max_value": 0.0698,
+        "min_score": 340,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 14,
+        "min_value": 0.0698,
+        "max_value": 0.0732,
+        "min_score": 380,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 15,
+        "min_value": 0.0732,
+        "max_value": 0.0766,
+        "min_score": 420,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 16,
+        "min_value": 0.0766,
+        "max_value": 0.08,
+        "min_score": 460,
+        "max_score": 500,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 17,
+        "min_value": 0.08,
+        "max_value": 0.08,
+        "min_score": 500,
+        "max_score": 500,
+        "label": "🟢🟢 满分"
+      },
+      {
+        "order": 18,
+        "min_value": 0.08,
+        "max_value": 0.088,
+        "min_score": 500,
+        "max_score": 460,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 19,
+        "min_value": 0.088,
+        "max_value": 0.096,
+        "min_score": 460,
+        "max_score": 420,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 20,
+        "min_value": 0.096,
+        "max_value": 0.104,
+        "min_score": 420,
+        "max_score": 380,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 21,
+        "min_value": 0.104,
+        "max_value": 0.112,
+        "min_score": 380,
+        "max_score": 340,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 22,
+        "min_value": 0.112,
+        "max_value": 0.12,
+        "min_score": 340,
+        "max_score": 300,
+        "label": "🟢 安全"
+      },
+      {
+        "order": 23,
+        "min_value": 0.12,
+        "max_value": 9.99,
+        "min_score": 300,
+        "max_score": 300,
+        "label": "🟢 安全"
+      }
+    ]
+  },
+  "rules": {
+    "LCR": {
+      "higher_is_better": 1,
+      "total_score": 500
+    },
+    "NSFR": {
+      "higher_is_better": 1,
+      "total_score": 500
+    },
+    "EVE": {
+      "higher_is_better": 0,
+      "total_score": 500
+    },
+    "ROE": {
+      "higher_is_better": 1,
+      "total_score": 500
+    },
+    "IBL": {
+      "higher_is_better": 0,
+      "total_score": 500
+    },
+    "LR": {
+      "higher_is_better": 1,
+      "total_score": 500
+    },
+    "CAR": {
+      "higher_is_better": 1,
+      "total_score": 500
+    }
+  },
+  "source_file": "评分标准_v14.3_EVE区间重设.xlsx; LCR/NSFR/EVE/CET1 segment score endpoint linear interpolation",
+  "source_sha256": "98331284666aebc1295e40bae36ab266799903d785fb1f2aa3bca7cbe4abe6e0"
+}

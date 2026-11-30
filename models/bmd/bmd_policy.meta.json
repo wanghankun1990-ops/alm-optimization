@@ -1,0 +1,93 @@
+{
+  "placeholder": false,
+  "created": "2026-11-09",
+  "model": "AccountBMD (BM^D)",
+  "trained_horizon_months": 36,
+  "project_horizon_months": 12,
+  "keys": 16,
+  "logit_shapes": [
+    [
+      36,
+      15
+    ],
+    [
+      36,
+      8
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      36,
+      6
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      36,
+      11
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      36,
+      3
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      36,
+      6
+    ]
+  ],
+  "note": "20261130：真实 bmd_policy.pt 已替换，placeholder=false。trained_horizon=36，运行时按 project_horizon=12 截断。",
+  "source": "inference/inference/run_bmd.py + prcp_alm/benchmarks.py AccountBMD",
+  "state_keys": [
+    "eligible_buckets",
+    "account_shares",
+    "allocation_logits.0",
+    "allocation_logits.1",
+    "allocation_logits.2",
+    "allocation_logits.3",
+    "allocation_logits.4",
+    "allocation_logits.5",
+    "allocation_logits.6",
+    "allocation_logits.7",
+    "allocation_logits.8",
+    "allocation_logits.9",
+    "allocation_logits.10",
+    "allocation_logits.11",
+    "theta.B",
+    "theta.K"
+  ],
+  "buffer_shapes": {
+    "eligible_buckets": [
+      12,
+      65
+    ],
+    "account_shares": [
+      12
+    ],
+    "theta.B": [
+      36
+    ],
+    "theta.K": [
+      36
+    ]
+  }
+}
